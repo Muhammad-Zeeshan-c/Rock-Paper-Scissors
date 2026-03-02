@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <div id="winner-msg"></div>
+
+    <div id="container">
+        <div id="Round"> Round <span id="Round-counter">1</span></div>
+
+        <div id="game-area">
+            <div id="your-section">
+                <div id="your-score" class="score-display">Your Score <span id="your-score-count">0</span></div>
+                <div id="user-stars" class="stars">
+                    <i class="fa-regular fa-star user-star"></i>
+                    <i class="fa-regular fa-star user-star"></i>
+                    <i class="fa-regular fa-star user-star"></i>
+                </div>
+                <div id="User-imgs">
+                    <div id="Rock" class="imgs"></div>
+                    <div id="Paper" class="imgs"></div>
+                    <div id="Scissors" class="imgs"></div>
+                </div>
+            </div>
+            
+            <div id="bot-section">
+                <div id="bot-score" class="score-display">Bot's Score <span id="bot-score-count">0</span></div>
+                <div id="bot-stars" class="stars">
+                    <i class="fa-regular fa-star bot-star"></i>
+                    <i class="fa-regular fa-star bot-star"></i>
+                    <i class="fa-regular fa-star bot-star"></i>
+                </div>
+                <div id="bot-choice-img" class="imgs">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+            </div>
+        </div>
+
+        <div id="Result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
